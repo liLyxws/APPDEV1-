@@ -15,3 +15,16 @@ body {
   display: grid;
   place-items: center;
 }
+
+@media (max-width: 900px) {
+  body {
+    padding: var(--space-md) 0;
+    place-items: start center;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: var(--space-sm) 0;
+  }
+}
