@@ -1,0 +1,34 @@
+.left {
+    width: 34%;
+    padding: 12vh var(--space-xl) 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tagline {
+    align-self: flex-start;
+    font-size: var(--font-size-tagline);
+    font-weight: 300;
+    line-height: 1.25;
+    color: var(--color-white);
+}
+
+.tagline strong {
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.logo {
+    height: 30vh;
+    max-height: 304px;
+    width: auto;
+    margin: auto 0;
+    filter: drop-shadow(0 20px 20px var(--color-shadow));
+}
+
+.link {
+    font-size: var(--font-size-base);
+    letter-spacing: var(--letter-spacing-base);
+    color: var(--color-white);
+}
