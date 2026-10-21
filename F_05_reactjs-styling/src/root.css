@@ -1,0 +1,34 @@
+:root {
+  /* Colors */
+  --color-primary: #4b687a;
+  --color-muted: #5f7c8d63;
+  --color-name: #567281;
+  --color-tab: #5f7c8d;
+  --color-heading: #7a999c;
+  --color-placeholder: #5f7c8d8c;
+  --color-facebook: #1877f2;
+  --color-white: #fff;
+  --color-page-bg: #f4f4f4;
+
+  /* Font */
+  --font-main: "Istok Web", sans-serif;
+
+  /* Font sizes */
+  --font-size-base: 16px;
+  --font-size-tab: 24px;
+  --font-size-name: 28px;
+  --font-size-title: 42px;
+
+  /* Spacing */
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+
+  /* Shape */
+  --radius-card: 16px;
+
+  /* Layout */
+  --form-width: 296px;
+  --form-offset: 93px;
+  --title-offset: 43px;
+}

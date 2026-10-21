@@ -1,0 +1,19 @@
+.card {
+    display: flex;
+    width: 90vw;
+    max-width: 876px;
+    min-height: 570px;
+    background: var(--color-white);
+    border-radius: var(--radius-card);
+}
+
+.image {
+    width: 43.4%;
+    object-fit: cover;
+    border-radius: var(--radius-card);
+}
+
+.right {
+    flex: 1;
+    padding-top: 51px;
+}
